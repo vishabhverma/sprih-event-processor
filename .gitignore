@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+.pytest_cache/
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
